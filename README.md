@@ -32,7 +32,7 @@ The test creates an isolated SQLite database and starts the same compiled Worker
 
 ## Structure
 
-`web/` contains original HTML, CSS, JavaScript and a code-drawn SVG illustration. `worker/api.js` implements JSON REST endpoints. `drizzle/` holds immutable schema SQL and migration journal. `build.mjs` embeds text assets into a portable Cloudflare Worker. `local.mjs` supplies a SQLite adapter to the same Worker fetch handler. Hosted D1 uses binding `DB`. Schema must be applied before serving requests; no runtime DDL is used. `worker/data.js` contains clearly fictional seed data loaded separately from migrations.
+`web/` contains HTML, CSS, JavaScript, original SVG line artwork and four optimised AI concept photographs. `theme.css` defines the shared visual system; `views.js` enhances the existing routed views while retaining the original API and event handlers. The photographs depict fictional concepts, not an actual event or actual traders; prompts and provenance are recorded in `web/assets/ASSET_SOURCES.md`. `worker/api.js` implements JSON REST endpoints. `drizzle/` holds immutable schema SQL and migration journal. `build.mjs` embeds text and image assets into a portable Cloudflare Worker. `local.mjs` supplies a SQLite adapter to the same Worker fetch handler. Hosted D1 uses binding `DB`. Schema must be applied before serving requests; no runtime DDL is used. `worker/data.js` contains clearly fictional seed data loaded separately from migrations.
 
 ## Boundaries and future work
 

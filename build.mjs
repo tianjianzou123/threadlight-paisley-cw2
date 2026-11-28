@@ -1,7 +1,10 @@
-import {readFileSync as read,writeFileSync as write,mkdirSync as mkdir} from 'node:fs';
+import {readFileSync as read,writeFileSync as write,mkdirSync as mkdir,readdirSync} from 'node:fs';
 mkdir('dist/server',{recursive:true});mkdir('dist/.openai',{recursive:true});
 const data=read('worker/data.js','utf8').replaceAll('export const','const');
 const api=read('worker/api.js','utf8').replace("import {stalls,traders} from './data.js';",'').replaceAll('export async function','async function');
-const files=Object.fromEntries(['index.html','style.css','app.js','scene.svg'].map(f=>['/'+f,read('web/'+f,'utf8')]));
+const files=Object.fromEntries(['index.html','style.css','theme.css','app.js','scene.svg'].map(f=>['/'+f,read('web/'+f,'utf8')]));
+files['/app.js']=files['/app.js'].replace("window.addEventListener('hashchange',route);route();","window.addEventListener('hashchange',route);")+'\n'+read('web/views.js','utf8');
+const images=Object.fromEntries(readdirSync('web/assets').filter(f=>f.endsWith('.webp')).map(f=>['/assets/'+f,read('web/assets/'+f).toString('base64')]));
 const code=`${data}\n${api}\nconst FILES=${JSON.stringify(files)};\nexport default {async fetch(r,env){const p=new URL(r.url).pathname;let response;if(p.startsWith('/api/'))response=await api(r,env);else{const name=FILES[p]?p:'/index.html';const types={'.html':'text/html','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml'};response=new Response(FILES[name],{headers:{'Content-Type':types[name.slice(name.lastIndexOf('.'))]+'; charset=utf-8'}})}const h=new Headers(response.headers);h.set('X-Content-Type-Options','nosniff');h.set('Referrer-Policy','no-referrer');h.set('Content-Security-Policy',"default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; base-uri 'none'; frame-ancestors 'none'; form-action 'self'");return new Response(response.body,{status:response.status,headers:h})}};`;
-write('dist/server/index.js',code);write('dist/.openai/hosting.json',read('.openai/hosting.json'));console.log('Built dependency-free Worker');
+const withImages=code.replace('const FILES=',`const IMAGES=${JSON.stringify(images)};const FILES=`).replace("else{const name=FILES[p]", "else if(IMAGES[p])response=new Response(Uint8Array.from(atob(IMAGES[p]),c=>c.charCodeAt(0)),{headers:{'Content-Type':'image/webp','Cache-Control':'public, max-age=3600'}});else{const name=FILES[p]");
+write('dist/server/index.js',withImages);write('dist/.openai/hosting.json',read('.openai/hosting.json'));console.log('Built dependency-free Worker and concept images');
