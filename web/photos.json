@@ -1,0 +1,156 @@
+{
+  "hero": {
+    "file": "heritage-hero.webp",
+    "title": "Christmas lamps typically sold at Berlin Christmas markets",
+    "alt": "Multiple illuminated ornamental paper-star lanterns hang below exposed wooden stall beams. Red/gold, cream and muted blue stars, perforated/patterned designs; a display shelf is visible below. This is actual Christmas-market lighting stock in Berlin.",
+    "author": "Chris Alban Hansen",
+    "source": "https://commons.wikimedia.org/wiki/File:Christmas_lamps_typically_sold_at_Berlin_Christmas_markets.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "Resized and converted to WebP; responsive CSS crops the displayed photograph. No scene content was generated or retouched. The adapted photograph remains licensed under CC BY-SA 2.0.",
+    "placements": [
+      "Homepage hero: wooden stall framing, glowing paper-star merchandise, rich warm festival photography"
+    ],
+    "localization": "Real photograph from Berlin, Germany; illustrative festive photography, not Paisley and not a record of the fictional event."
+  },
+  "abbey": {
+    "file": "heritage-abbey.webp",
+    "title": "Paisley Abbey",
+    "alt": "Full exterior of the historic Paisley Abbey with its square tower, gothic windows and foreground lawn; pale sky, winter bare trees, no watermark.",
+    "author": "Mark Harkin",
+    "source": "https://commons.wikimedia.org/wiki/File:Paisley_Abbey_(11611355456).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Resized and converted to WebP; responsive CSS crops the displayed photograph. No scene content was generated or retouched.",
+    "placements": [
+      "Paisley cultural section and visitor guide"
+    ],
+    "localization": "Authentic Paisley Abbey, Scotland. This is not a Christmas-event photograph."
+  },
+  "craft": {
+    "file": "heritage-craft.webp",
+    "title": "Two white ceramic mug",
+    "alt": "Handmade ceramic mugs on a pale wooden shelf, with pastel pink geometric decoration, white speckled glazes and green bowls below.",
+    "author": "Katja Vogt",
+    "source": "https://unsplash.com/photos/two-white-ceramic-mug-CipURjPCXOo",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "Resized and converted to WebP; responsive CSS crops the displayed photograph. No scene content was generated or retouched.",
+    "placements": [
+      "Handmade Crafts category and Little Kiln Studio only"
+    ],
+    "localization": "Illustrative third-party photography. Not Paisley unless explicitly identified, and not stock photographed for a fictional trader."
+  },
+  "food": {
+    "file": "heritage-food.webp",
+    "title": "A cookie cutter and cookies",
+    "alt": "Gingerbread figures with white icing, baking cutter, small nuts and warm string-light details on a light baking surface.",
+    "author": "Nina Plobner",
+    "source": "https://unsplash.com/photos/a-cookie-cutter-and-cookies-ohiTmZwqxrM",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "Resized and converted to WebP; responsive CSS crops the displayed photograph. No scene content was generated or retouched.",
+    "placements": [
+      "Festive Food category"
+    ],
+    "localization": "Illustrative third-party photography. Not Paisley unless explicitly identified, and not stock photographed for a fictional trader."
+  },
+  "gifts": {
+    "file": "heritage-gifts.webp",
+    "title": "Wrapped Christmas gifts with red ribbons and pine sprigs",
+    "alt": "Kraft-paper wrapped gifts with red ribbon and red-white striped paper, pine sprigs, twine and seasonal gift tags on wood.",
+    "author": "Raymond Petrik",
+    "source": "https://unsplash.com/photos/wrapped-christmas-gifts-with-red-ribbons-and-pine-sprigs-pH5nOE-Wyzs",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "Resized and converted to WebP; responsive CSS crops the displayed photograph. No scene content was generated or retouched.",
+    "placements": [
+      "Christmas Gifts category"
+    ],
+    "localization": "Illustrative third-party photography. Not Paisley unless explicitly identified, and not stock photographed for a fictional trader."
+  },
+  "maker-oat": {
+    "file": "heritage-maker-oat.webp",
+    "title": "A stack of oatmeal cookies on a plate next to a jar of",
+    "alt": "Oatmeal cookies stacked on a pottery plate with a glass oat jar behind, pale cloth and natural side light.",
+    "author": "Caroline Green",
+    "source": "https://unsplash.com/photos/a-stack-of-oatmeal-cookies-on-a-plate-next-to-a-jar-of-Ir1EmjxRua4",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "Resized and converted to WebP; responsive CSS crops the displayed photograph. No scene content was generated or retouched.",
+    "placements": [
+      "Glen & Grain only"
+    ],
+    "localization": "Illustrative third-party photography. Not Paisley unless explicitly identified, and not stock photographed for a fictional trader."
+  },
+  "maker-textiles": {
+    "file": "heritage-maker-textiles.webp",
+    "title": "A colorful floral scarf hangs on a hanger",
+    "alt": "Red, teal and gold floral scarves hanging on gold hangers at a craft market; source does not establish fibre or handweaving.",
+    "author": "Geoffrey Moffett",
+    "source": "https://unsplash.com/photos/a-colorful-floral-scarf-hangs-on-a-hanger-aqi8jqVHET4",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "Resized and converted to WebP; responsive CSS crops the displayed photograph. No scene content was generated or retouched.",
+    "placements": [
+      "Thread & Thistle only; illustrative scarves, do not describe this photographed textile as verified local or handwoven"
+    ],
+    "localization": "Illustrative third-party photography. Not Paisley unless explicitly identified, and not stock photographed for a fictional trader."
+  },
+  "maker-preserves": {
+    "file": "heritage-maker-preserves.webp",
+    "title": "Several jars of honey sit on a table",
+    "alt": "Golden-orange jars of homemade marmalade on a wooden kitchen table, naturally backlit in warm light. The photographer caption says homemade marmalade, despite generated title calling it honey. Contents are not verified as pear.",
+    "author": "Rob Wicks",
+    "source": "https://unsplash.com/photos/several-jars-of-honey-sit-on-a-table-6n-P7ggqcZc",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "Resized and converted to WebP; responsive CSS crops the displayed photograph. No scene content was generated or retouched.",
+    "placements": [
+      "Winter Orchard only; warm illustrative fruit preserves, not photographed stock of this fictional trader"
+    ],
+    "localization": "Illustrative third-party photography. Not Paisley unless explicitly identified, and not stock photographed for a fictional trader."
+  },
+  "maker-paper": {
+    "file": "heritage-maker-paper.webp",
+    "title": "A lit paper star lantern glows warmly",
+    "alt": "An illuminated cream folded paper-star lantern with tiny perforations against a dark warm background.",
+    "author": "Artur Opala",
+    "source": "https://unsplash.com/photos/a-lit-paper-star-lantern-glows-warmly-9IsGDEmJmQQ",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "Resized and converted to WebP; responsive CSS crops the displayed photograph. No scene content was generated or retouched.",
+    "placements": [
+      "Northlight Paper only"
+    ],
+    "localization": "Illustrative third-party photography. Not Paisley unless explicitly identified, and not stock photographed for a fictional trader."
+  },
+  "maker-candles": {
+    "file": "heritage-maker-candles.webp",
+    "title": "White and brown ceramic jar",
+    "alt": "Three dark small candle vessels with round wooden lids and pale labels, a pale sculptural object and stacked dishes behind; unlit. Labels are visible, not a fictional trader brand.",
+    "author": "Tron Le",
+    "source": "https://unsplash.com/photos/white-and-brown-ceramic-jar-G55jng3jT44",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "Resized and converted to WebP; responsive CSS crops the displayed photograph. No scene content was generated or retouched.",
+    "placements": [
+      "Moss & Ember only; illustrative candle vessels, refillability not established by photograph"
+    ],
+    "localization": "Illustrative third-party photography. Not Paisley unless explicitly identified, and not stock photographed for a fictional trader."
+  },
+  "maker-ceramics": {
+    "file": "heritage-craft.webp",
+    "title": "Two white ceramic mug",
+    "alt": "Handmade ceramic mugs on a pale wooden shelf, with pastel pink geometric decoration, white speckled glazes and green bowls below.",
+    "author": "Katja Vogt",
+    "source": "https://unsplash.com/photos/two-white-ceramic-mug-CipURjPCXOo",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "Resized and converted to WebP; responsive CSS crops the displayed photograph. No scene content was generated or retouched.",
+    "placements": [
+      "Little Kiln Studio; illustrative ceramics photography"
+    ],
+    "localization": "Illustrative third-party photography. Not Paisley unless explicitly identified, and not stock photographed for a fictional trader."
+  }
+}
